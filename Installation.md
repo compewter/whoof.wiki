@@ -18,8 +18,4 @@ $ cd client
 $ npm install
 ```
 
-### Run
-*Don't forget to change directory back to the root of the repo
-```sh
-$ npm start
-```
+Next see [Configuration](https://github.com/compewter/whoof/wiki/Configuration)
