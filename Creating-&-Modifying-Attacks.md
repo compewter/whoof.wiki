@@ -1,4 +1,4 @@
-# Creating/Modifying Attacks
+# Creating & Modifying Attacks
 We recommend creating attacks with the admin web app's Attack Builder:  
 ![screenshot](https://user-images.githubusercontent.com/9021719/39608658-dd9ac762-4ef7-11e8-9667-9f255fba52f6.jpg)
 
