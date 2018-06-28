@@ -23,12 +23,12 @@ Note this example attack is particularly verbose as it has instructions to log i
 ### Edit Attack
 To edit an attack you can click on the edit button:  
 ![ss](https://user-images.githubusercontent.com/9021719/42006785-ca9b972c-7a30-11e8-8065-b902665d367d.jpg)  
-For details on this see [Creating Attacks](https://github.com/compewter/whoof/wiki/).
+For details on this see [Creating Attacks](https://github.com/compewter/whoof/wiki/Creating-&-Modifying-Attacks).
 
 ### Export Attack
 To export an attack you can click on the export button:  
 ![ss](https://user-images.githubusercontent.com/9021719/42006863-45790e52-7a31-11e8-9ba4-ccbd35c34a54.jpg)  
-This will download the attack in JSON format which can be imported as described in [Importing Attacks](https://github.com/compewter/whoof/wiki/).
+This will download the attack in JSON format which can be imported as described in [Importing Attacks](https://github.com/compewter/whoof/wiki/Importing-&-Exporting-Attacks).
 
 ### Attacking with the Terminal
 Additionally you can use the terminal to execute your commands in target pages. This process is described in detail in [Terminal](https://github.com/compewter/whoof/wiki/).
