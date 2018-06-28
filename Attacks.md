@@ -31,4 +31,4 @@ To export an attack you can click on the export button:
 This will download the attack in JSON format which can be imported as described in [Importing Attacks](https://github.com/compewter/whoof/wiki/Importing-&-Exporting-Attacks).
 
 ### Attacking with the Terminal
-Additionally you can use the terminal to execute your commands in target pages. This process is described in detail in [Terminal](https://github.com/compewter/whoof/wiki/).
+Additionally you can use the terminal to execute your commands in target pages. This process is described in detail in [Terminal](https://github.com/compewter/whoof/wiki/Terminal).
