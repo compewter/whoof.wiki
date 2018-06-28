@@ -20,6 +20,11 @@ When an attack is executed you will likely see information logged in the termina
 ![ss](https://user-images.githubusercontent.com/9021719/42006694-4e687bb6-7a30-11e8-90d5-49cebf96c98e.jpg)  
 Note this example attack is particularly verbose as it has instructions to log it's progress.
 
+### Favorite Attack
+Attacks can be favorited in the attack section by clicking on the star icon:  
+![ss](https://user-images.githubusercontent.com/9021719/42064170-109b529e-7aea-11e8-9a10-14c41013f331.jpg)  
+Only favorite attacks will be listed when an admin initially loads the web app. Other attacks can be found using the search bar.
+
 ### Edit Attack
 To edit an attack you can click on the edit button:  
 ![ss](https://user-images.githubusercontent.com/9021719/42006785-ca9b972c-7a30-11e8-8065-b902665d367d.jpg)  
